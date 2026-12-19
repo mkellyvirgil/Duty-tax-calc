@@ -1,0 +1,6 @@
+{
+  "name": "DutyCalc",
+  "description": "Rwanda RRA customs tax and landed cost calculator with live exchange rates, dynamic invoice lines, and value-based transport sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
